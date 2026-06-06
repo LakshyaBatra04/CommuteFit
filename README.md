@@ -41,13 +41,13 @@ Currently, CommuteFit automatically detects and injects commute data on:
 Since the extension is currently in beta and not yet published on the Chrome Web Store, you can install it locally in "Developer Mode".
 
 ### Prerequisites
-*   Google Chrome Browser.
+*   Google Chrome Browser.         
 *   An active **Ola Maps API Key**. (You can generate a free one by signing up at the [Ola Maps Developer Portal](https://maps.olawebservices.com/)).
 
 ### Steps to Install
 1. **Clone the repository to your local machine:**
-```bash
-   git clone [https://github.com/lakshyabatra04/commutefit.git](https://github.com/lakshyabatra04/commutefit.git)
+bash git clone [https://github.com/lakshyabatra04/commutefit.git](https://github.com/lakshyabatra04/commutefit.git)
+
 Open Chrome Extension Management:
 
 Open Google Chrome.
